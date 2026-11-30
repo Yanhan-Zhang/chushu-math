@@ -1,0 +1,62 @@
+[
+  {
+    "book_id": "g7a",
+    "title": "七年级上册",
+    "short_title": "7上",
+    "grade": 7,
+    "semester": "上",
+    "order_index": 1,
+    "page_count": 204,
+    "page_offset": 4
+  },
+  {
+    "book_id": "g7b",
+    "title": "七年级下册",
+    "short_title": "7下",
+    "grade": 7,
+    "semester": "下",
+    "order_index": 2,
+    "page_count": 212,
+    "page_offset": 4
+  },
+  {
+    "book_id": "g8a",
+    "title": "八年级上册",
+    "short_title": "8上",
+    "grade": 8,
+    "semester": "上",
+    "order_index": 3,
+    "page_count": 200,
+    "page_offset": 4
+  },
+  {
+    "book_id": "g8b",
+    "title": "八年级下册",
+    "short_title": "8下",
+    "grade": 8,
+    "semester": "下",
+    "order_index": 4,
+    "page_count": 174,
+    "page_offset": 6
+  },
+  {
+    "book_id": "g9a",
+    "title": "九年级上册",
+    "short_title": "9上",
+    "grade": 9,
+    "semester": "上",
+    "order_index": 5,
+    "page_count": 185,
+    "page_offset": 3
+  },
+  {
+    "book_id": "g9b",
+    "title": "九年级下册",
+    "short_title": "9下",
+    "grade": 9,
+    "semester": "下",
+    "order_index": 6,
+    "page_count": 100,
+    "page_offset": 4
+  }
+]

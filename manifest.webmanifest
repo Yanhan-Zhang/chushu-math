@@ -1,0 +1,24 @@
+{
+  "name": "初数筑基 · 浙教版初中数学",
+  "short_name": "初数筑基",
+  "description": "浙教版 7-9 年级数学同步复习与防超纲计算特训独立版",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8fafc",
+  "theme_color": "#4338ca",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
